@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>order | hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header> 
+      <div class="logo">hotel</div>
+  <nav>
+  <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">order</a>
+    <a href="gallery.html">gallery</a>
+    <a href="about us.html">about us</a>
+    <a href="contact us.html">Contact</a>
+  </nav>
+ </header>
+ 
+<div class="info-bar">
+  <span>📍Location:  Rwanda , west ,Nyabihu ,Bigogwe , Bikingi</span>
+  <span>📞call us: +250 785564401</span>
+</div>
+<section class="content">
+    <p><h2>make your order now</h2></p>
+    <form id="orderform">
+<label>first name:</label><input type="text" required/><br><br>
+             <label>last name:</label><input type="text" required/><br><br>
+              <label>email id:</label><input type="text" required/><br><br>
+               <label>mobile number:</label><input type="text" required/><br><br>
+                 <label>address:</label><textarea></textarea><br><br>
+                       <label>select item</label><select type="drop-down">
+                <option>menu</option><option>fish</option><option>juice</option><option>beer</option><option>chichen</option></select><br><br>
+                  <button value="submit">order</button>
+
+</form>                
+
+</section>
+<footer><p> <p>© 2026 hotel. All rights reserved.powered by BYOSE TEC</p>
+   <br><h3>connect with developer</h3><br><P><a href="https://wa.me/250785564401" target="_blank">BYOSE CEO:0785564401</a></P><br>
+    <p><a href="http://byosetech.netlify.app">website:byosetech.netlify.app</a></p><br>
+        <p>email:emmanb90@gmail.com</p></p></footer>
+<script>document.getElementById("orderform")?.addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thank you! your order have been placed.");
+  this.reset();
+});</script>
+</body>
+</html>

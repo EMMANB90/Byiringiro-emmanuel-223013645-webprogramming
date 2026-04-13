@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>body {
+         background-color: #1a1a1a; 
+         font-family: sans-serif; 
+         display: flex; 
+         justify-content: center; 
+         padding-top: 50px;
+         }
+.converter-box { background-color: #cccccc; padding: 30px; width: 350px; border-radius: 5px; }
+h2 { text-align: center; color: #666; font-size: 18px; margin-bottom: 30px; }
+label { display: block; color: #888; font-size: 12px; margin-top: 15px; }
+input, select { width: 100%; padding: 10px; margin-top: 5px; border: none; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background-color: #4da6ff; color: white; border: none; margin-top: 20px; cursor: pointer; font-weight: bold; }
+.result-area { margin-top: 20px; }
+#result { background-color: #262626; color: white; padding: 40px 10px; font-style: italic; font-size: 14px; }
+</style>
+</head>
+<body>
+    <div class="converter-box">
+        <h2>Currency Converter APP</h2>
+        
+        <label>Enter Amount IN FRW</label>
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <label>Select Currency</label>
+        <select id="currency">
+            <option value="USD">USD</option>
+            <option value="EURO">EURO</option>
+        </select>
+
+        <label>Rate</label>
+        <input type="number" id="rate" placeholder="Enter rate">
+
+        <button onclick="convert()">CONVERT</button>
+
+        <div class="result-area">
+            <p>Result</p>
+            <div id="result">Result Here ....</div>
+        </div>
+    </div>
+    <script>function convert() {
+    const amount = document.getElementById('amount').value;
+    const rate = document.getElementById('rate').value;
+    const currency = document.getElementById('currency').value;
+    const resultDiv = document.getElementById('result');
+    if (amount === "" || rate === "") {
+        resultDiv.innerHTML = "Please enter both amount and rate.";
+        return;
+    }
+
+    const convertedAmount = (parseFloat(amount) / parseFloat(rate)).toFixed(2);
+
+    resultDiv.innerHTML = `${amount} FRW is approximately ${convertedAmount} ${currency}`;
+}
+</script>
+</body>
+</html>
